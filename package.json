@@ -9,9 +9,10 @@
   "nuclear": {
     "displayName": "Deezer",
     "category": "discovery",
+    "categories": ["dashboard", "playlists"],
     "icon": {
       "type": "link",
-      "link": "https://e-cdns-files.dzcdn.net/cache/images/common/favicon/favicon-96x96.b77d1bf2206a2f20a5ab.png"
+      "link": "https://raw.githubusercontent.com/NuclearPlayer/nuclear-plugin-deezer-dashboard/master/assets/icon.png"
     },
     "permissions": []
   },
